@@ -124,3 +124,5 @@ QMAKE_SUBSTITUTES += rds_rc
 RC_FILE = $$OUT_PWD/rds.rc
 
 message("RDS version resource: $$RDS_VER_STR ($$RDS_VER_NUM), git $$RDS_GIT_DESC")
+
+include(../Other/sign.pri)
