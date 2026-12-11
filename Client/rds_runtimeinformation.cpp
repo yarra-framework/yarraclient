@@ -339,10 +339,10 @@ int rdsRuntimeInformation::determineNumarisXVersion()
                 break;
             }
 
-            // XB-series may look like "NX2501_20251231." We look for the first part.
-            buffer.truncate(buffer.indexOf("_"));
-
-            if (buffer=="NX2501")
+            // XB-series may look like "NX2501_20251231."
+            // buffer.truncate(buffer.indexOf("_"));
+            // We don't currently distinguish between them, so we just look for NX.
+            if (buffer.startsWith("NX"))
             {
                 detectedVersion=RDS_XB10A;
                 break;
